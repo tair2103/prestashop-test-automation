@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<System name="PrestaShopCheckout">
+  <Parameters>
+    <Parameter id="0" name="CustomerType" type="1">
+      <values>
+        <value>VIP</value>
+        <value>Guest</value>
+        <value>Registered</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="1" name="Product" type="1">
+      <values>
+        <value>BaseCombination</value>
+        <value>PricedCombination</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="2" name="SpecificPrice" type="1">
+      <values>
+        <value>Yes</value>
+        <value>No</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="3" name="Coupon" type="1">
+      <values>
+        <value>Yes</value>
+        <value>No</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="4" name="Carrier" type="1">
+      <values>
+        <value>Standard</value>
+        <value>Express</value>
+        <value>Pickup</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="5" name="Country" type="1">
+      <values>
+        <value>Domestic</value>
+        <value>International</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="6" name="Quantity" type="1">
+      <values>
+        <value>Low</value>
+        <value>High</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+  </Parameters>
+  <OutputParameters />
+  <Relations />
+  <Constraints>
+    <Constraint text="Country = &quot;International&quot; =&gt; Carrier != &quot;Pickup&quot;">
+      <Parameters>
+        <Parameter name="Country" />
+        <Parameter name="Carrier" />
+      </Parameters>
+    </Constraint>
+  </Constraints>
+  <Testset doi="2">
+    <Testcase TCNo="0">
+      <Value>1</Value>
+      <Value>VIP</Value>
+      <Value>PricedCombination</Value>
+      <Value>No</Value>
+      <Value>No</Value>
+      <Value>Standard</Value>
+      <Value>International</Value>
+      <Value>High</Value>
+    </Testcase>
+    <Testcase TCNo="1">
+      <Value>2</Value>
+      <Value>VIP</Value>
+      <Value>BaseCombination</Value>
+      <Value>Yes</Value>
+      <Value>Yes</Value>
+      <Value>Express</Value>
+      <Value>Domestic</Value>
+      <Value>Low</Value>
+    </Testcase>
+    <Testcase TCNo="2">
+      <Value>3</Value>
+      <Value>VIP</Value>
+      <Value>PricedCombination</Value>
+      <Value>Yes</Value>
+      <Value>No</Value>
+      <Value>Pickup</Value>
+      <Value>Domestic</Value>
+      <Value>High</Value>
+    </Testcase>
+    <Testcase TCNo="3">
+      <Value>4</Value>
+      <Value>Guest</Value>
+      <Value>BaseCombination</Value>
+      <Value>No</Value>
+      <Value>Yes</Value>
+      <Value>Standard</Value>
+      <Value>International</Value>
+      <Value>Low</Value>
+    </Testcase>
+    <Testcase TCNo="4">
+      <Value>5</Value>
+      <Value>Guest</Value>
+      <Value>PricedCombination</Value>
+      <Value>Yes</Value>
+      <Value>No</Value>
+      <Value>Express</Value>
+      <Value>International</Value>
+      <Value>High</Value>
+    </Testcase>
+    <Testcase TCNo="5">
+      <Value>6</Value>
+      <Value>Guest</Value>
+      <Value>BaseCombination</Value>
+      <Value>No</Value>
+      <Value>Yes</Value>
+      <Value>Pickup</Value>
+      <Value>Domestic</Value>
+      <Value>High</Value>
+    </Testcase>
+    <Testcase TCNo="6">
+      <Value>7</Value>
+      <Value>Registered</Value>
+      <Value>PricedCombination</Value>
+      <Value>Yes</Value>
+      <Value>Yes</Value>
+      <Value>Standard</Value>
+      <Value>Domestic</Value>
+      <Value>Low</Value>
+    </Testcase>
+    <Testcase TCNo="7">
+      <Value>8</Value>
+      <Value>Registered</Value>
+      <Value>BaseCombination</Value>
+      <Value>No</Value>
+      <Value>No</Value>
+      <Value>Express</Value>
+      <Value>International</Value>
+      <Value>Low</Value>
+    </Testcase>
+    <Testcase TCNo="8">
+      <Value>9</Value>
+      <Value>Registered</Value>
+      <Value>PricedCombination</Value>
+      <Value>No</Value>
+      <Value>Yes</Value>
+      <Value>Pickup</Value>
+      <Value>Domestic</Value>
+      <Value>High</Value>
+    </Testcase>
+    <Testcase TCNo="9">
+      <Value>10</Value>
+      <Value>Registered</Value>
+      <Value>PricedCombination</Value>
+      <Value>Yes</Value>
+      <Value>No</Value>
+      <Value>Pickup</Value>
+      <Value>Domestic</Value>
+      <Value>Low</Value>
+    </Testcase>
+  </Testset>
+  <Header>
+    <Value />
+    <Value>CustomerType</Value>
+    <Value>Product</Value>
+    <Value>SpecificPrice</Value>
+    <Value>Coupon</Value>
+    <Value>Carrier</Value>
+    <Value>Country</Value>
+    <Value>Quantity</Value>
+  </Header>
+  <Stat-Data>
+    <ExecutionTime>0.0</ExecutionTime>
+    <MaxDomainSize>3</MaxDomainSize>
+    <MinDomainSize>2</MinDomainSize>
+    <TotalNoOfCombination>108</TotalNoOfCombination>
+    <TotalNoOfTests>10</TotalNoOfTests>
+    <Algorithm>IPOG</Algorithm>
+  </Stat-Data>
+</System>
+

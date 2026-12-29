@@ -1,0 +1,17 @@
+# ACTS Test Suite Generation: Sun Dec 20 15:56:21 IST 2026
+#  '*' represents don't care value 
+# Degree of interaction coverage: 2
+# Number of parameters: 7
+# Maximum number of values per parameter: 3
+# Number of configurations: 10
+CustomerType,Product,SpecificPrice,Coupon,Carrier,Country,Quantity
+VIP,PricedCombination,No,No,Standard,International,High
+VIP,BaseCombination,Yes,Yes,Express,Domestic,Low
+VIP,PricedCombination,Yes,No,Pickup,Domestic,High
+Guest,BaseCombination,No,Yes,Standard,International,Low
+Guest,PricedCombination,Yes,No,Express,International,High
+Guest,BaseCombination,No,Yes,Pickup,Domestic,High
+Registered,PricedCombination,Yes,Yes,Standard,Domestic,Low
+Registered,BaseCombination,No,No,Express,International,Low
+Registered,PricedCombination,No,Yes,Pickup,Domestic,High
+Registered,PricedCombination,Yes,No,Pickup,Domestic,Low
