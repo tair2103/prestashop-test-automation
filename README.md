@@ -1,6 +1,6 @@
 # E-commerce Checkout Test Automation
 
-Automated end-to-end tests for the checkout of [PrestaShop](https://www.prestashop.com), an open-source online store. The tests buy products as a guest, a registered customer and a VIP customer, and check that the final price is correct for every mix of discounts, taxes and shipping. Built as a pair project for a software quality engineering course at Ben-Gurion University.
+Automated end-to-end tests for the checkout of [PrestaShop](https://www.prestashop.com), an open-source online store. The tests buy products as a guest, a registered customer and a VIP customer, and check that the final price is correct for different mixes of discounts, taxes and shipping. Built as a pair project for a software quality engineering course at Ben-Gurion University.
 
 ![A test applying a coupon and completing the checkout steps](demo.gif)
 
